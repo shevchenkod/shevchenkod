@@ -22,3 +22,5 @@ I prefer simple designs with as few moving parts as necessary. I automate repeti
 - Databases: PostgreSQL, Microsoft SQL Server
 - Scripting: PowerShell, Bash, Python
 - Business application stack: Laravel, Vue
+
+[hello@shevchenkod.com](mailto:hello@shevchenkod.com)

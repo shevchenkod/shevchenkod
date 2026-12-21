@@ -8,12 +8,12 @@ I also lead the design and delivery of business software: an ERP and CRM system,
 
 ### Building and running AI workflows
 
-I built an AI environment that I've used daily for the past year across web development, infrastructure, DevOps and IT security.
+AI agents have been part of my daily work for the past year – in web development, infrastructure, DevOps and IT security. I designed the environment they work in:
 
-- I select models based on task complexity and cost. Agents write and review code, with automated tests and security checks before release.
-- Agents use a persistent knowledge base of over 500 structured notes and dozens of documented procedures to retain project context and previous decisions.
-- I run a self-hosted model gateway with custom integrations and use semantic search across internal documentation. Local models handle data that must remain within the network.
-- Agents run in sandboxes with restricted permissions and rules governing which models may process which data. High-risk actions require human approval.
+- Models are chosen by task complexity and cost. Agents write and review code; automated tests and security checks run before release.
+- A persistent knowledge base – over 500 structured notes and dozens of documented procedures – keeps project context and past decisions between sessions.
+- A self-hosted model gateway with custom integrations, semantic search across internal documentation, and local models for data that must stay inside the network.
+- Sandboxes with restricted permissions, rules on which models may process which data, and human approval for high-risk actions.
 
 ### How I work
 

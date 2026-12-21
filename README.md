@@ -2,18 +2,9 @@
 
 Infrastructure and DevOps engineer with 20 years in IT. I've designed and managed IT infrastructure for several companies, covering server rooms, office networks, virtualization, cloud services, Microsoft 365, email and security. Together that is around 200 servers and virtual machines, more than 1,500 users and over 15 offices in eight countries across Europe and North America. I've managed migrations, day-to-day production operations, incident response and disaster recovery.
 
-I use infrastructure as code to automate provisioning and configuration, and CI/CD pipelines and GitOps to deploy applications to Kubernetes. My [homelab platform](https://github.com/shevchenkod/DevOps-Lab-Full-Cycle-Homelab-Platform) shows this in practice: Kubernetes on Proxmox, Terraform provisioning, 26 applications deployed through Argo CD, monitoring and tested disaster recovery. I built it to give a DevOps team hands-on experience with the entire process, from provisioning infrastructure to deploying applications and testing recovery.
+I automate infrastructure with Terraform and Ansible and deploy to Kubernetes through CI/CD and GitOps – my [homelab platform](https://github.com/shevchenkod/DevOps-Lab-Full-Cycle-Homelab-Platform) shows the full cycle, from provisioning to tested disaster recovery.
 
-I also lead the design and delivery of business software: an ERP and CRM system, a team task manager and custom business applications.
-
-### Building and running AI workflows
-
-AI agents have been part of my daily work for the past year – in web development, infrastructure, DevOps and IT security. I designed the environment they work in:
-
-- Models are chosen by task complexity and cost. Agents write and review code; automated tests and security checks run before release.
-- A persistent knowledge base – over 500 structured notes and dozens of documented procedures – keeps project context and past decisions between sessions.
-- A self-hosted model gateway with custom integrations, semantic search across internal documentation, and local models for data that must stay inside the network.
-- Sandboxes with restricted permissions, rules on which models may process which data, and human approval for high-risk actions.
+I also lead the design and delivery of business software, such as an ERP and CRM system and a team task manager, and use AI agents daily in engineering work, with code review, tests and data rules built in.
 
 ### How I work
 
@@ -31,6 +22,15 @@ I prefer simple designs with as few moving parts as necessary. I automate repeti
 - Databases: PostgreSQL, Microsoft SQL Server
 - Scripting: PowerShell, Bash, Python
 - Business application stack: Laravel, Vue
+
+### Public work
+
+- [homelab platform](https://github.com/shevchenkod/DevOps-Lab-Full-Cycle-Homelab-Platform) – Kubernetes on Proxmox, Terraform, Argo CD, observability and disaster recovery
+- [hetzner-isolated-infrastructure](https://github.com/shevchenkod/hetzner-isolated-infrastructure) – application servers without public IPs behind one hardened firewall
+- [zabbix-grafana-monitoring](https://github.com/shevchenkod/zabbix-grafana-monitoring) – distributed monitoring with encrypted agents and actionable alerts
+- [server-maintenance-runbooks](https://github.com/shevchenkod/server-maintenance-runbooks) – encrypted off-site backups, restore drills and patching routines
+- [entra-id-toolkit](https://github.com/shevchenkod/entra-id-toolkit) – PowerShell audits of identity security, privileged access and Conditional Access
+- [ai-engineering-workspace](https://github.com/shevchenkod/ai-engineering-workspace) – reference architecture for controlled AI-assisted engineering
 
 ### Contact
 

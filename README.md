@@ -2,7 +2,7 @@
 
 Infrastructure and DevOps engineer with 20 years in IT. I've designed and managed IT infrastructure for several companies, covering server rooms, office networks, virtualization, cloud services, Microsoft 365, email and security. Together that is around 200 servers and virtual machines, more than 1,500 users and over 15 offices in eight countries across Europe and North America. I've managed migrations, day-to-day production operations, incident response and disaster recovery.
 
-I use infrastructure as code to automate provisioning and configuration, and CI/CD pipelines and GitOps to deploy applications to Kubernetes. My [homelab platform](https://github.com/shevchenkod/DevOps-Lab-Full-Cycle-Homelab-Platform) shows this in practice: Kubernetes on Proxmox, Terraform provisioning, 17 applications deployed through Argo CD, monitoring and tested disaster recovery. I built it to give a DevOps team hands-on experience with the entire process, from provisioning infrastructure to deploying applications and testing recovery.
+I use infrastructure as code to automate provisioning and configuration, and CI/CD pipelines and GitOps to deploy applications to Kubernetes. My [homelab platform](https://github.com/shevchenkod/DevOps-Lab-Full-Cycle-Homelab-Platform) shows this in practice: Kubernetes on Proxmox, Terraform provisioning, 26 applications deployed through Argo CD, monitoring and tested disaster recovery. I built it to give a DevOps team hands-on experience with the entire process, from provisioning infrastructure to deploying applications and testing recovery.
 
 I also lead the design and delivery of business software: an ERP and CRM system, a team task manager and custom business applications.
 
